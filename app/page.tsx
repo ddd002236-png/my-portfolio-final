@@ -320,14 +320,14 @@ export default function Home() {
                 </div>
                 <div className="project-links">
                   <a
-                    href="https://github.com/ddd002236-png/my-portfolio"
+                    href="https://github.com/ddd002236-png/my-portfolio-final"
                     target="_blank"
                     rel="noreferrer"
                   >
                     GitHub 소스 보기 ↗
                   </a>
                   <a
-                    href="https://my-portfolio-eight-woad-65.vercel.app/"
+                    href="https://my-portfolio-final-sage.vercel.app/"
                     target="_blank"
                     rel="noreferrer"
                   >
